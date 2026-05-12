@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+*.tmp
+
+# Keep private/local Codex state out of this repo.
+.codex/
+generated_images/
+beta-corgi-run/

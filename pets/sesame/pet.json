@@ -1,0 +1,6 @@
+{
+  "id": "sesame",
+  "displayName": "\u829d\u9ebb",
+  "description": "\u72f8\u82b1\u732b\u829d\u9ebb\u7684 Codex \u81ea\u5b9a\u4e49\u5ba0\u7269\uff0c\u9002\u914d idle\u3001running\u3001waving\u3001jumping\u3001failed\u3001waiting\u3001review \u7b49\u72b6\u6001\u3002",
+  "spritesheetPath": "spritesheet.webp"
+}
